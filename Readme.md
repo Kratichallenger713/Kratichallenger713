@@ -10,7 +10,7 @@
 </h1>
 
 <p align="center">
-Full Stack Developer • AI & ML Student • MERN Stack Enthusiast
+Full Stack Developer • Data Analyst • AI & ML Student • MERN Stack Enthusiast
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@ Currently, I'm strengthening my skills in **Software Development, Data Structure
 ---
 
 # Areas of Interest
-
+- Data Analyst
 - Full Stack Web Development (MERN Stack)
 - Backend Development
 - REST API Development
