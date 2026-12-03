@@ -5,7 +5,7 @@
 
 <h1 align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=34&duration=3500&pause=1200&color=70A5FD&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Kratika+Bathav;Software+Developer;Full+Stack+Developer;AI+%26+ML+Student;MERN+Stack+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=34&duration=3500&pause=1200&color=70A5FD&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Kratika+Bathav;Data+Analyst;Software+Developer;Full+Stack+Developer;AI+%26+ML+Student;MERN+Stack+Developer" alt="Typing SVG" />
 
 </h1>
 
